@@ -489,3 +489,15 @@ a.acc:hover{border-color:#2a7f84}
 .gstep ul{margin:0;padding-left:18px}.gstep li{margin:0 0 8px}
 .gdl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
 @media(max-width:560px){.gstep{grid-template-columns:44px 1fr;gap:12px}.gnum{font-size:26px}}
+
+/* v6: header logo stays large on every page and does not shrink on scroll */
+.bar .brand,.scrolled .bar .brand{font-size:34px}
+.bar .brand svg,.scrolled .bar .brand svg{width:66px;height:67px}
+@media(max-width:1320px){.bar .brand,.scrolled .bar .brand{font-size:30px}.bar .brand svg,.scrolled .bar .brand svg{width:58px;height:59px}.nav a{letter-spacing:1px}}
+@media(max-width:1180px){.bar .brand,.scrolled .bar .brand{font-size:28px}.bar .brand svg,.scrolled .bar .brand svg{width:54px;height:55px}}
+.ihero .wrap{text-align:center}
+.ihero .wrap>*{margin-left:auto;margin-right:auto}
+.ihero .lede{max-width:760px}
+.ihero .btns{justify-content:center;display:flex;flex-wrap:wrap;gap:10px}
+.ihero .crumbs{text-align:center}
+@media(max-width:860px){.bar .brand,.scrolled .bar .brand{font-size:24px}.bar .brand svg,.scrolled .bar .brand svg{width:46px;height:47px}}
