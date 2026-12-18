@@ -495,6 +495,7 @@ a.acc:hover{border-color:#2a7f84}
 .bar .brand svg,.scrolled .bar .brand svg{width:66px;height:67px}
 @media(max-width:1320px){.bar .brand,.scrolled .bar .brand{font-size:30px}.bar .brand svg,.scrolled .bar .brand svg{width:58px;height:59px}.nav a{letter-spacing:1px}}
 @media(max-width:1180px){.bar .brand,.scrolled .bar .brand{font-size:28px}.bar .brand svg,.scrolled .bar .brand svg{width:54px;height:55px}}
+.qlinks.start{padding-top:72px;padding-bottom:72px}
 .ihero .wrap{text-align:center}
 .ihero .wrap>*{margin-left:auto;margin-right:auto}
 .ihero .lede{max-width:760px}
